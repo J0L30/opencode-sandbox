@@ -13,7 +13,12 @@
         "auto": {
           "name": "FreeLLMAPI Auto Router",
           "capabilities": { "tools": true, "input": ["text"], "output": ["text"] },
-          "limit": { "context": 131072, "output": 32768 }
+          "limit": { "context": 49600, "output": 8192 }
+        },
+        "fusion": {
+          "name": "FreeLLMAPI Fusion",
+          "capabilities": { "tools": true, "input": ["text"], "output": ["text"] },
+          "limit": { "context": 49600, "output": 8192 }
         }
       }
     }
