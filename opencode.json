@@ -7,7 +7,7 @@
       "env": ["FREELLM_API_KEY"],
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        "baseURL": "https://REPLACE-WITH-YOUR-RAILWAY-URL/v1"
+        "baseURL": "https://freellmapi-production-5a694221.up.railway.app/v1"
       },
       "models": {
         "auto": {
