@@ -5,11 +5,7 @@ Run the OpenCode coding agent on a free OpenShift Developer Sandbox cluster, con
 ## What is here
 
 - `Dockerfile` builds the official OpenCode image `ghcr.io/anomalyco/opencode` as a non-root user, so the OpenShift Sandbox can start it. It adds git, curl and ssh.
-- `opencode.json` tells OpenCode to use FreeLLMAPI as its model provider. It sends the model name `auto`.
-
-## Before you deploy
-
-Open `opencode.json` and replace `https://REPLACE-WITH-YOUR-RAILWAY-URL/v1` with your real Railway URL, for example `https://freellmapi-production.up.railway.app/v1`. The address must end in `/v1`.
+- `opencode.json` tells OpenCode to use FreeLLMAPI as its model provider. It points at `https://freellmapi-production-5a694221.up.railway.app/v1` and sends the model name `auto`.
 
 ## Deploy on sandbox.redhat.com
 
@@ -28,7 +24,7 @@ Open `opencode.json` and replace `https://REPLACE-WITH-YOUR-RAILWAY-URL/v1` with
 
 From any machine with curl:
 
-    curl https://YOUR-RAILWAY-URL/v1/models -H "Authorization: Bearer $FREELLM_API_KEY"
+    curl https://freellmapi-production-5a694221.up.railway.app/v1/models -H "Authorization: Bearer $FREELLM_API_KEY"
 
 If that returns a model list, OpenCode will work with the same URL and key.
 
