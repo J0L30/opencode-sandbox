@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "freellmapi/auto",
+  "providers": {
+    "freellmapi": {
+      "name": "FreeLLMAPI",
+      "env": ["FREELLM_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "https://REPLACE-WITH-YOUR-RAILWAY-URL/v1"
+      },
+      "models": {
+        "auto": {
+          "name": "FreeLLMAPI Auto Router",
+          "capabilities": { "tools": true, "input": ["text"], "output": ["text"] },
+          "limit": { "context": 131072, "output": 32768 }
+        }
+      }
+    }
+  }
+}

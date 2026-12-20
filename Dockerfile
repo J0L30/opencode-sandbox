@@ -7,6 +7,9 @@ RUN apk add --no-cache git curl openssh-client \
  && chown -R 1001:0 /home/opencode /workspace \
  && chmod -R g=u /home/opencode /workspace
 
+COPY opencode.json /home/opencode/.config/opencode/opencode.json
+RUN chown 1001:0 /home/opencode/.config/opencode/opencode.json && chmod g=u /home/opencode/.config/opencode/opencode.json
+
 ENV HOME=/home/opencode
 USER 1001
 WORKDIR /workspace
